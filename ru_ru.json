@@ -1,0 +1,23 @@
+{
+  "itemGroup.wrathofnature": "Гнев природы",
+  "item.wrathofnature.disaster_staff": "Посох катастроф",
+  "item.wrathofnature.disaster_staff.selected": "Выбрано: %s, сила %s",
+  "item.wrathofnature.disaster_staff.tip1": "ПКМ: обрушить бедствие туда, куда смотришь",
+  "item.wrathofnature.disaster_staff.tip2": "Shift + ПКМ: следующий пресет",
+  "item.wrathofnature.disaster_staff.denied": "Только операторы и игроки в творческом режиме",
+  "item.wrathofnature.disaster_staff.no_target": "Некуда целиться",
+  "disaster.wrathofnature.tornado": "Торнадо",
+  "disaster.wrathofnature.earthquake": "Землетрясение",
+  "disaster.wrathofnature.tsunami": "Цунами",
+  "disaster.wrathofnature.storm": "Шторм",
+  "msg.wrathofnature.start.tornado": "Формируется торнадо! (сила %s)",
+  "msg.wrathofnature.start.earthquake": "Земля начинает трястись! (сила %s)",
+  "msg.wrathofnature.start.tsunami": "Идёт цунами! Скорее на возвышенность! (сила %s)",
+  "msg.wrathofnature.start.storm": "Надвигается свирепый шторм! (сила %s)",
+  "msg.wrathofnature.tsunami_warning": "ЦУНАМИ: бегите от воды или поднимайтесь как можно выше!",
+  "cmd.wrathofnature.started": "Запущено: %s (сила %s)",
+  "cmd.wrathofnature.stopped": "Остановлено бедствий: %s",
+  "cmd.wrathofnature.list_header": "Активных бедствий: %s",
+  "cmd.wrathofnature.unknown_type": "Неизвестный тип. Доступно: tornado, earthquake, tsunami, storm.",
+  "cmd.wrathofnature.limit": "Уже запущено слишком много бедствий (см. maxActiveDisasters в конфиге)."
+}

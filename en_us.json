@@ -1,0 +1,23 @@
+{
+  "itemGroup.wrathofnature": "Wrath of Nature",
+  "item.wrathofnature.disaster_staff": "Staff of Calamity",
+  "item.wrathofnature.disaster_staff.selected": "Selected: %s, power %s",
+  "item.wrathofnature.disaster_staff.tip1": "Right-click: unleash it where you look",
+  "item.wrathofnature.disaster_staff.tip2": "Sneak + right-click: next preset",
+  "item.wrathofnature.disaster_staff.denied": "Only operators and creative players may use this",
+  "item.wrathofnature.disaster_staff.no_target": "Nothing in range to aim at",
+  "disaster.wrathofnature.tornado": "Tornado",
+  "disaster.wrathofnature.earthquake": "Earthquake",
+  "disaster.wrathofnature.tsunami": "Tsunami",
+  "disaster.wrathofnature.storm": "Storm",
+  "msg.wrathofnature.start.tornado": "A tornado is forming! (power %s)",
+  "msg.wrathofnature.start.earthquake": "The ground begins to shake! (power %s)",
+  "msg.wrathofnature.start.tsunami": "A tsunami is coming! Get to high ground! (power %s)",
+  "msg.wrathofnature.start.storm": "A violent storm rolls in! (power %s)",
+  "msg.wrathofnature.tsunami_warning": "TSUNAMI WARNING: run away from the water or climb as high as you can!",
+  "cmd.wrathofnature.started": "Started %s (power %s)",
+  "cmd.wrathofnature.stopped": "Stopped %s disaster(s)",
+  "cmd.wrathofnature.list_header": "Active disasters: %s",
+  "cmd.wrathofnature.unknown_type": "Unknown type. Use tornado, earthquake, tsunami or storm.",
+  "cmd.wrathofnature.limit": "Too many disasters are already running (see maxActiveDisasters in the config)."
+}
